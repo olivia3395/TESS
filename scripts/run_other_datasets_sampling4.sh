@@ -11,10 +11,10 @@ set -euo pipefail
 #   bash scripts/run_other_datasets_sampling4.sh
 #
 # Optional:
-#   DATASETS="bitcoin electricity environment" NUM_SAMPLES=4 OVERWRITE=0 bash scripts/run_other_datasets_sampling4.sh
+#   DATASETS="fnspid" NUM_SAMPLES=4 OVERWRITE=0 bash scripts/run_other_datasets_sampling4.sh
 
 DATA_ROOT="${DATA_ROOT:-/home/user_home/hyh/workspace/TESS-RC2}"
-DATASETS="${DATASETS:-fnspid bitcoin electricity environment}"
+DATASETS="${DATASETS:-fnspid}"
 
 PRIMITIVES="${PRIMITIVES:-distribution_shift volatility shape temporal_influence}"
 SPLITS="${SPLITS:-train vali test}"

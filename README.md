@@ -158,7 +158,6 @@ MSE comparison:
 </div>
 
 - Financial datasets: substantial gains under pronounced event-driven non-stationarity.
-- General datasets: best on Electricity and runner-up on Environment, showing stable predictive capability.
 - Overall: up to 29.1% MSE reduction over the strongest baseline.
 
 ## Installation
@@ -218,13 +217,11 @@ python -m experiments.summarize_additive_results --out-root outputs/tess_basic/f
 ## Citation
 
 ```bibtex
-@inproceedings{
-li2026from,
-title={From Text to Forecasts: Bridging Modality Gap with Temporal Evolution Semantic Space},
-author={Lehui Li and Yuyao Wang and Jisheng Yan and Wei Zhang and Jinliang Deng and Haoliang Sun and Zhongyi Han and Yongshun Gong},
-booktitle={Forty-third International Conference on Machine Learning},
-year={2026},
-url={https://openreview.net/forum?id=S2Fd1GEyv6}
+@article{li2026text,
+  title={From Text to Forecasts: Bridging Modality Gap with Temporal Evolution Semantic Space},
+  author={Li, Lehui and Wang, Yuyao and Yan, Jisheng and Zhang, Wei and Deng, Jinliang and Sun, Haoliang and Han, Zhongyi and Gong, Yongshun},
+  journal={arXiv preprint arXiv:2603.12664},
+  year={2026}
 }
 ```
 

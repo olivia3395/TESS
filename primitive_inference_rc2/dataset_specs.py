@@ -11,7 +11,7 @@ from pathlib import Path
 
 
 VALID_SPLITS = ("train", "vali", "test")
-VALID_DATASETS = ("fnspid", "electricity")
+VALID_DATASETS = ("fnspid",)
 
 
 @dataclass(frozen=True)
